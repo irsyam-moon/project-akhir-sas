@@ -13,6 +13,7 @@ body {
   flex-direction: column;
   align-items: center;
   scroll-behavior: smooth;
+  
 }
 
 .navbar {
@@ -72,13 +73,13 @@ body {
   align-items: center;
   gap: 50px;
   background: #393E46;
-    width: 100%;
-    align-items: center;
+  width: 100%;
+  align-items: center;
 }
 
 .hero {
-    margin-top: 8%;
-    color: #DFD0B8;
+  margin-top: 8%;
+  color: #DFD0B8;
 }
 
 .btn-1 {
@@ -129,10 +130,11 @@ body {
   display: flex;
   background: #222831;
   color: #DFD0B8;
-  width: 9%;
+  width: 10%;
   text-align: center;
   border-radius: 50px;
   justify-content: center;
+  padding: 10px;
 }
 
 .card img {
@@ -144,71 +146,63 @@ body {
   height: auto;
 }
 
-.card-skill h3{
-  display: flex;
-  background: #DFD0B8;
-  width: 11%;
-  color: #222831;
+.skills-section{
   text-align: center;
-  border-radius: 50px;
-  justify-content: right;
-  height: 10%;
-  padding: 10px;
-}
-
-.card-skill {
-    
   background: #393E46;
-  display: flex;
   width: 100%;
   padding: 50px;
-  left: 100px;
-  justify-content: right;
 }
 
-.skills img {
-  display: flex ; 
-  width: 120px;
-  transition: transform 0.2s;
-  justify-content: right;
+.title {
+  display: inline-block;
+  background: #DFD0B8;
+  color: #222831;
   padding: 10px;
-  background-color: #DFD0B8;
-  border-radius: 30px;
-  margin-right: 11rem;
-  align-items: right;
-  text-align: right;
-}
-
-.skills img:hover {
-  transform: scale(1.15);
-}
-
-.skills {
-  display: flex;
-  align-items: right;
-  gap: 5px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 30px;
   border-radius: 50px;
+  margin-bottom: 40px;
 }
 
-.project p{
-  color: white;
- 
+.skills-container {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+
+.skill-card {
+  background: #f0dfc7;
+  width: 140px;
+  height: 140px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .3s;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.skill-card:hover {
+  transform: translateY(8px) scale(1.05);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+.skill-card img {
+  width: 70px;
 }
 
 .project h3{
   display: flex;
   padding: 10px;
-  width: 12%;
+  width: 10%;
   background: #948979;
   color: #222831;
   text-align: center;
   border-radius: 50px;
   justify-content: center;
   position: relative;
-  left: 44%;
+  left: 45%;
 }
 
 .project {
@@ -226,6 +220,7 @@ body {
   justify-content: center;
   flex-wrap: wrap;
   margin-top: 30px;
+  margin-bottom: 2%;
 }
 
 .project-list img  {
@@ -237,6 +232,11 @@ body {
   padding: 10px;
   background-color: #393E46;
   border-radius: 30px;
+}
+
+.project-list img {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
 }
 
 .project-list img:hover {
